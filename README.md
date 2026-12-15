@@ -11,6 +11,7 @@
 | [0217-contains-duplicate](https://github.com/srinath-16/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/srinath-16/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/srinath-16/leetcode/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [1472-design-browser-history](https://github.com/srinath-16/leetcode/tree/main/1472-design-browser-history/) | Medium |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/srinath-16/leetcode/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 | [2965-find-missing-and-repeated-values](https://github.com/srinath-16/leetcode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Dynamic Programming
@@ -88,6 +89,7 @@
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1472-design-browser-history](https://github.com/srinath-16/leetcode/tree/main/1472-design-browser-history/) | Medium |
 | [1603-design-parking-system](https://github.com/srinath-16/leetcode/tree/main/1603-design-parking-system/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -109,4 +111,20 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/srinath-16/leetcode/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/srinath-16/leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/srinath-16/leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/srinath-16/leetcode/tree/main/1472-design-browser-history/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1472-design-browser-history](https://github.com/srinath-16/leetcode/tree/main/1472-design-browser-history/) | Medium |
 <!---LeetCode Topics End-->
